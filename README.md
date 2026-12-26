@@ -26,7 +26,7 @@
            <img alt="devto" src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" width="50">
          </picture>
       </a>
-      <a href="https://www.linkedin.com/in/egor-kosaretskiy-841789223">
+      <a href="https://www.linkedin.com/in/egor-kosaretskiy">
          <img alt="linkedin" src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
          width="50">
       </a>
